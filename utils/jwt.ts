@@ -2,7 +2,7 @@ import jwt from 'jsonwebtoken'
 
 export function generateToken(payload: object) {
   const { JWT_SECRET, JWT_EXPIRES_IN } = getJWTConfig()
-  return jwt.sign(payload, JWT_SECRET, { expiresIn: JWT_EXPIRES_IN })
+  return jwt.sign(payload, JWT_SECRET, { expiresIn: JWT_EXPIRES_IN as jwt.SignOptions['expiresIn'] })
 }
 
 export function verifyToken(token: string) {
