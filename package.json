@@ -39,7 +39,7 @@
     "@vercel/speed-insights": "^2.1.1",
     "ahooks": "^3.11.0",
     "cookie": "^2.0.2",
-    "feather-icons-react": "^0.7.1",
+    "feather-icons-react": "^1.0.0",
     "jsonwebtoken": "^9.0.3",
     "next": "16.5.1",
     "otplib": "^12.0.1",
